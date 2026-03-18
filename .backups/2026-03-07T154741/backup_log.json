@@ -1,0 +1,32 @@
+﻿[
+    {
+        "resource_path":  "C:\\Work\\TG_aggregator\\tg_aggregator\\models.py",
+        "action":  "backup_before_modify",
+        "timestamp":  "2026-03-07T15:47:41+02:00",
+        "backup_path":  "C:\\Work\\TG_aggregator\\.backups\\2026-03-07T154741\\models.py"
+    },
+    {
+        "resource_path":  "C:\\Work\\TG_aggregator\\tg_aggregator\\crud.py",
+        "action":  "backup_before_modify",
+        "timestamp":  "2026-03-07T15:47:41+02:00",
+        "backup_path":  "C:\\Work\\TG_aggregator\\.backups\\2026-03-07T154741\\crud.py"
+    },
+    {
+        "resource_path":  "C:\\Work\\TG_aggregator\\tg_aggregator\\collector.py",
+        "action":  "backup_before_modify",
+        "timestamp":  "2026-03-07T15:47:41+02:00",
+        "backup_path":  "C:\\Work\\TG_aggregator\\.backups\\2026-03-07T154741\\collector.py"
+    },
+    {
+        "resource_path":  "C:\\Work\\TG_aggregator\\tg_aggregator\\bot.py",
+        "action":  "backup_before_modify",
+        "timestamp":  "2026-03-07T15:47:41+02:00",
+        "backup_path":  "C:\\Work\\TG_aggregator\\.backups\\2026-03-07T154741\\bot.py"
+    },
+    {
+        "resource_path":  "C:\\Work\\TG_aggregator\\tg_aggregator\\main.py",
+        "action":  "backup_before_modify",
+        "timestamp":  "2026-03-07T15:47:41+02:00",
+        "backup_path":  "C:\\Work\\TG_aggregator\\.backups\\2026-03-07T154741\\main.py"
+    }
+]
